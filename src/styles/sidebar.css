@@ -1,0 +1,49 @@
+.sidebar{
+
+position:fixed;
+
+left:0;
+top:0;
+
+width:220px;
+height:100vh;
+
+background:linear-gradient(180deg,#667eea,#764ba2);
+
+padding:30px 20px;
+
+color:white;
+
+}
+
+.logo{
+
+font-size:22px;
+margin-bottom:40px;
+
+}
+
+.sidebar nav{
+
+display:flex;
+flex-direction:column;
+gap:15px;
+
+}
+
+.sidebar a{
+
+color:white;
+text-decoration:none;
+padding:10px;
+border-radius:8px;
+
+transition:0.3s;
+
+}
+
+.sidebar a:hover{
+
+background:rgba(255,255,255,0.2);
+
+}
